@@ -8,6 +8,8 @@ import {catalogue,locations} from '@/lib/customer';
 import {PlanCard,PlanSearch,Shell} from './ui';
 import WorkspaceLoading from './workspace-loading';
 
+export const dynamic='force-dynamic';
+
 const steps=[
   [MapPin,'Choose your pickup point','Find a participating campus, PG or office near you.'],
   [CalendarDays,'Make the plan yours','Pick a kitchen rotation or build your weekly menu.'],
